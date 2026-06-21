@@ -1,120 +1,123 @@
-# 🌟 Premium Developer Portfolio — Khushal Kumar Sahu
+# 🌌 Khushal Kumar Sahu — Full-Stack AI Engineer
 
-A state-of-the-art, high-performance developer portfolio built with **React**, **TypeScript**, and **Vanilla CSS**. Designed with rich modern aesthetics, interactive glassmorphic cards, glowing micro-animations, and dynamic scroll reveals.
+<div align="center">
 
----
+![Header Banner](https://img.shields.io/badge/PORTFOLIO-KHUSHAL_KUMAR_SAHU-6366f1?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-## 🚀 Live Demo & Links
+[![React](https://img.shields.io/badge/React-19.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-MERN-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Vercel](https://img.shields.io/badge/Vercel-Deployment-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-300+-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Khushal-Codex/)
 
-*   **Portfolio Website:** [Live Link](https://github.com/khushalkks) 
-*   **LinkedIn:** [@khushal-kumar-sahu](https://www.linkedin.com/in/khushal-kumar-sahu-4aaa4a242)
-*   **GitHub:** [@khushalkks](https://github.com/khushalkks)
-*   **LeetCode:** [@Khushal-Codex](https://leetcode.com/u/Khushal-Codex/)
-*   **Email:** [kkskumarsahu31@gmail.com](mailto:kkskumarsahu31@gmail.com)
+<p align="center">
+  <a href="https://github.com/khushalkks">✨ Live Portfolio</a> • 
+  <a href="https://www.linkedin.com/in/khushal-kumar-sahu-4aaa4a242">💼 LinkedIn</a> • 
+  <a href="https://leetcode.com/u/Khushal-Codex/">⚡ LeetCode</a> • 
+  <a href="mailto:kkskumarsahu31@gmail.com">📧 Email Me</a>
+</p>
 
----
-
-## ✨ Features & Design Highlights
-
-*   **Dark Mode Glassmorphism:** Translucent glass panels (`backdrop-filter`) with subtle glowing borders, linear-gradient masks, and deep ambient space backdrops.
-*   **Interactive Mouse Glow:** Dynamic radial glow background that tracks the user's cursor positions in real-time.
-*   **Scroll-Triggered Reveals:** Adaptive scroll animation hook using the native browser `IntersectionObserver` API for smooth, hardware-accelerated fade-ins.
-*   **Roles Typewriter:** Customized typewriter hook that cycles through professional developer roles.
-*   **Future-Proof Data Layer:** Entire resume content (projects, experiences, achievements, stats) is isolated in a centralized data file (`portfolioData.ts`) for clean updates.
-*   **Responsive Layout:** Pixel-perfect adaptive styling optimized across mobile, tablet, and widescreen monitor resolutions.
+</div>
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## 📌 Executive Summary
 
-### Frontend Core
-*   **Framework:** React 19 (TypeScript)
-*   **Styles:** Pure Vanilla CSS (Flexbox, CSS Grid, Custom Variables, Custom Keyframes)
-*   **Icons:** Inline optimized custom SVG vectors
+A state-of-the-art developer portfolio built as a modular React single-page application. The interface leverages **Vanilla CSS** for premium dark-mode glassmorphic cards, mouse glow hover coordinate tracking, and viewport entrance triggers without relying on heavyweight libraries. 
 
-### Project Modules Structure
+> [!NOTE]
+> All resume contents (projects, timeline, credentials, links) are structured in a centralized data file (`portfolioData.ts`), facilitating updates within minutes.
+
+---
+
+## 🎨 Interactive Micro-Animations & Features
+
+| Feature | Rationale | Technical Implementation |
+| :--- | :--- | :--- |
+| **🌌 Cursor Mouse Glow** | Gives a premium, immersive ambient backdrop. | Custom `useMouseGlow` hook binding coordinate variables to CSS. |
+| **🌊 Scroll-Spy Reveals** | Animates sections into the viewport dynamically. | `useScrollActive` hook utilizing native `IntersectionObserver`. |
+| **⚡ Terminal Typewriter** | Loops through active skills and developer roles. | `useTypewriter` scheduling characters dynamically. |
+| **📊 Quick Stats Dashboard** | Provides quick metrics (LeetCode, GPA, graduation). | Reactive flex grids styled with border-glow variables. |
+| **✨ Glassmorphic Cards** | Elevates aesthetics to a high-end SaaS feel. | Backdrop filters (`blur(16px)`) and translucent border borders. |
+
+---
+
+## 🛠️ Codebase Architecture & Modular Mapping
+
+The codebase has been refactored from a single monolithic file into a clean directory layout dividing layout, hooks, data, and styles:
+
 ```text
-my-portfolio/
-├── src/
-│   ├── components/         # Modular layout units
-│   │   ├── Navbar/         # Blurred sticky nav menu
-│   │   ├── Hero/           # Splash content & intro header
-│   │   ├── QuickStats/     # Coding stats dashboard widget
-│   │   ├── TechStack/      # Skills categorizer grid
-│   │   ├── Projects/       # Interactive project detail cards
-│   │   ├── Experience/     # Work experience vertical timelines
-│   │   ├── Education/      # Academic qualification segments
-│   │   ├── Achievements/   # Star badge verification cards
-│   │   ├── Contact/        # Glowing footer CTA panels
-│   │   └── Footer/         # Copyright and tech markers
-│   │
-│   ├── data/
-│   │   └── portfolioData.ts # Centralized resume data store (GPA, links, bullets)
-│   │
-│   ├── hooks/
-│   │   ├── useMouseGlow.ts   # Interactive mouse gradient tracker
-│   │   ├── useScrollActive.ts # Observer-based scrolling reveals
-│   │   └── useTypewriter.ts   # Terminal typewriter effect
-│   │
-│   ├── pages/
-│   │   └── Intro.tsx       # Main page aggregator shell
-│   │
-│   ├── App.tsx             # App router/root component
-│   └── index.tsx           # Dom renderer entrypoint
+src/
+├── components/          # Reusable JSX components
+│   ├── Navbar/          # Glassmorphic header with scroll navigation
+│   ├── Hero/            # Greeting layout, typewriter, CTAs, and socials
+│   ├── QuickStats/      # Dynamic metric display cards
+│   ├── TechStack/       # Category grid (Languages, Frontend, Backend, ML, Tools)
+│   ├── Projects/        # Featured projects showing Git & Demo links
+│   ├── Experience/      # Vertical experience timeline with glowing nodes
+│   ├── Education/       # Academic timeline cards (JUET & Bishop Johnson)
+│   ├── Achievements/    # Coding milestones & certificates
+│   ├── Contact/         # Email button CTA & social grid
+│   └── Footer/          # Copyright credentials
+│
+├── data/
+│   └── portfolioData.ts # Data layer: CENTRALIZED profile, stats, and links
+│
+├── hooks/
+│   ├── useMouseGlow.ts   # Cursor background glow controller
+│   ├── useScrollActive.ts # Scroll reveal trigger
+│   └── useTypewriter.ts   # Role typing state hook
+│
+├── pages/
+│   └── Intro.tsx        # Container combining modular component items
+│
+├── App.tsx              # App root
+└── index.css            # Core design system tokens, fonts, and grid overrides
 ```
 
 ---
 
-## 💡 Highlighted Projects
+## 💡 Featured Projects & Source Repositories
 
-1.  **Wellero — Medical Booking Platform**
-    *   *Stack:* React, Node.js, Express, MongoDB, Tailwind CSS, Framer Motion
-    *   *Features:* Scalable healthcare booking system, secure JWT auth, optimized MongoDB query endpoints.
-    *   *Repos:* [Code](https://github.com/khushalkks/MediCenter) | [Demo](https://medicenter-frontend.vercel.app)
+### 🏥 Wellero — Full-Stack Medical Care Platform
+*   *Stack:* React, Node.js, Express, MongoDB, Tailwind, Framer Motion
+*   *Highlights:* Automated appointment schedules, JWT authentication, responsive mobile animations.
+*   *Links:* [Source Code](https://github.com/khushalkks/MediCenter) | [Live Demo](https://medicenter-frontend.vercel.app)
 
-2.  **ReadyBoss — Job Application & Interview Tracker**
-    *   *Stack:* React, Node.js, Express, MongoDB, Gemini API, Cohere API, Socket.io, Tailwind CSS
-    *   *Features:* ATS matches, mock interview training tools, real-time WebSocket state pipelines.
-    *   *Repos:* [Code](https://github.com/khushalkks/AptitudeX) | [Demo](https://aptitude-x-1cx8-d6j2v5m0w-khushals-projects-24912b0c.vercel.app/)
+### 📈 ReadyBoss — Resume & Job tracker
+*   *Stack:* React, Node.js, Express, MongoDB, Gemini API, Cohere API, Socket.io
+*   *Highlights:* ATS match analytics, AI mockup interviews, live WebSocket progress updates.
+*   *Links:* [Source Code](https://github.com/khushalkks/AptitudeX) | [Live Demo](https://aptitude-x-1cx8-d6j2v5m0w-khushals-projects-24912b0c.vercel.app/)
 
-3.  **CortexCraft — AI-Powered Study Assistant**
-    *   *Stack:* React, Node.js, Python, Hugging Face, Google LLM APIs, MongoDB
-    *   *Features:* Text summaries, dynamic flashcards, quiz makers, Python AI microservices.
-    *   *Repos:* [Code](https://github.com/khushalkks/Codex) | [Demo](https://codex-psi-teal.vercel.app)
+### 📝 CortexCraft — AI Study Companion
+*   *Stack:* React, Node.js, Python, Hugging Face NLP, MongoDB
+*   *Highlights:* Summarization engine, flashcard quizzer, Python microservice, REST API connects.
+*   *Links:* [Source Code](https://github.com/khushalkks/Codex) | [Live Demo](https://codex-psi-teal.vercel.app)
 
 ---
 
-## 🚀 Getting Started Locally
+## ⚙️ Running Locally
 
-To get a local copy up and running, follow these steps:
+Follow these steps to run a local sandbox copy:
 
-### Prerequisites
-*   Node.js (v18 or higher recommended)
-*   npm or yarn
-
-### Installation
-1.  Clone the repository:
+1.  **Clone the Repository:**
     ```bash
     git clone https://github.com/khushalkks/Khushal.git
     cd my-portfolio
     ```
-2.  Install dependencies:
+
+2.  **Install Node Modules:**
     ```bash
     npm install
     ```
-3.  Start the development server:
+
+3.  **Launch Local Server:**
     ```bash
     npm start
     ```
-4.  Open [http://localhost:3000](http://localhost:3000) to view it in the browser!
+    *Open [http://localhost:3000](http://localhost:3000) to view it live in your browser.*
 
----
-
-## 📦 Deployment
-
-### Build for Production
-To generate an optimized bundle, run:
-```bash
-npm run build
-```
-This outputs minified assets inside the `build` directory, ready to be hosted on platform layers like **Vercel**, **Netlify**, or **GitHub Pages**.
+4.  **Produce Production Build:**
+    ```bash
+    npm run build
+    ```
