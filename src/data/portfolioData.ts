@@ -88,7 +88,7 @@ export const PROFILE: ProfileInfo = {
 export const QUICK_STATS: QuickStat[] = [
   { value: "8.54", label: "GPA · JUET" },
   { value: "300+", label: "LeetCode Solved" },
-  { value: "3", label: "Live Projects" },
+  { value: "5", label: "Live Projects" },
   { value: "2027", label: "Graduating Year" },
 ];
 
@@ -102,6 +102,36 @@ export const TECH_GROUPS: TechGroup[] = [
 ];
 
 export const PROJECTS: ProjectData[] = [
+  {
+    name: "Bit-Interview",
+    tag: "AI Interview Simulator · LangGraph",
+    tagColor: "#06b6d4",
+    desc: "An AI-powered technical interview simulator featuring a LangGraph-based adaptive agent for real-time voice rounds, Monaco + Judge0 live code execution, and automated resume-to-JD matching.",
+    tech: ["React", "FastAPI", "LangGraph", "MongoDB", "Redis", "Gemini API", "Monaco Editor", "Judge0"],
+    live: "https://bit-interview.vercel.app/",
+    code: "https://github.com/khushalkks/bit-Interview",
+    gradient: "linear-gradient(135deg, rgba(8, 51, 68, 0.15), rgba(6, 182, 212, 0.15))",
+    bullets: [
+      "Designed a LangGraph-based adaptive AI agent to conduct real-time voice-driven mock interviews.",
+      "Built a Monaco + Judge0 code execution sandbox supporting live multi-language coding rounds.",
+      "Automated resume-to-JD matching using PyMuPDF parsing and semantic embeddings for personalized questioning.",
+    ],
+  },
+  {
+    name: "SatVision",
+    tag: "Computer Vision · PyTorch",
+    tagColor: "#8b5cf6",
+    desc: "A deep learning satellite image change detection engine using a U-Net semantic segmentation model in PyTorch for pixel-level bitemporal analysis, featuring an interactive dark-themed Streamlit dashboard with confidence heatmaps.",
+    tech: ["PyTorch", "U-Net", "Streamlit", "Computer Vision", "Sentinel-2", "NumPy", "Pillow"],
+    live: "https://reactworld-2brozvokqbcqn2rhympkzh.streamlit.app/",
+    code: "https://github.com/khushalkks/React_World",
+    gradient: "linear-gradient(135deg, rgba(88, 28, 135, 0.15), rgba(139, 92, 246, 0.15))",
+    bullets: [
+      "Built a U-Net semantic segmentation model in PyTorch for pixel-level bitemporal satellite change detection.",
+      "Optimized a 6-channel input pipeline using combined BCE + Dice loss, achieving 96.8% recall on OSCD dataset.",
+      "Deployed an interactive dark-themed Streamlit dashboard featuring confidence heatmaps and model evaluation metrics.",
+    ],
+  },
   {
     name: "Wellero",
     tag: "Healthcare · MERN Stack",
